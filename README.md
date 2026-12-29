@@ -22,3 +22,11 @@ Next.js 14 (App Router) + PostgreSQL (Supabase) + Vercel. Spesifikasi lengkap: `
 
 - "Hari ini" dihitung lewat fungsi SQL `today_wib()` (Asia/Jakarta), tidak bergantung zona waktu server.
 - Semua tabel memakai RLS tanpa policy: API publik Supabase tidak bisa membaca data. Aplikasi mengakses database lewat koneksi Postgres dari server.
+
+## Cara Menjalankan (Lokal)
+
+1. Pasang dependensi: `npm install`
+2. Salin `.env.example` menjadi `.env.local`, lalu isi nilainya.
+3. Siapkan database: `node scripts/migrate.mjs`, lalu `node scripts/seed.mjs`
+4. Jalankan aplikasi: `npm run dev`
+5. Buka `http://localhost:3000`
