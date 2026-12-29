@@ -96,7 +96,7 @@ export default function TicketCard({ code, clinicName }) {
           })()
         )}
         <p className="muted small center-text">
-          {offline ? 'Koneksi terputus, mencoba lagi… ' : 'Halaman ini memperbarui diri setiap 5 detik. '}
+          {httpStatus === 404 && !t ? null : (offline ? 'Koneksi terputus, mencoba lagi… ' : 'Halaman ini memperbarui diri setiap 5 detik. ')}
           <Link href="/papan">Lihat papan antrean</Link>
         </p>
       </main>
